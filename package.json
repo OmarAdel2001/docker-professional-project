@@ -1,0 +1,24 @@
+{
+  "name": "docker-professional-project",
+  "version": "1.0.0",
+  "description": "Example professional Dockerized Node.js API with tests and CI-ready structure.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest --runInBand",
+    "lint": "eslint ."
+  },
+  "author": "Omar Adel",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0",
+    "nodemon": "^3.1.0",
+    "eslint": "^9.7.0"
+  }
+}
+
